@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>拾词 · 六级十词</title>
+  <meta name="description" content="每天十个六级单词：4 个复习，6 个没学过。先判断会不会，再看音标、释义、例句和记忆提示。">
+  <meta name="theme-color" content="#f2ede3">
+  <meta name="color-scheme" content="light">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="拾词">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-route="boot">
+  <div id="app" class="app">
+    <div class="boot-screen">
+      <img class="boot-mark" src="icons/icon-192.png" alt="" width="64" height="64">
+      <p class="boot-brand">拾词</p>
+      <p class="boot-copy">正在摊开今天的词卡…</p>
+      <span class="spinner" aria-hidden="true"></span>
+    </div>
+  </div>
+  <div id="overlay-root"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <noscript>
+    <div class="noscript-card">拾词需要开启 JavaScript 才能使用。</div>
+  </noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

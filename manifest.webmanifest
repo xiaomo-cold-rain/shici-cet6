@@ -1,0 +1,77 @@
+{
+  "id": "./index.html",
+  "name": "拾词 · 六级十词",
+  "short_name": "拾词",
+  "description": "每天 10 个六级单词：4 个复习，6 个没学过。先判断，再看答案。",
+  "lang": "zh-CN",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f2ede3",
+  "theme_color": "#f2ede3",
+  "categories": [
+    "education",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "今日十词",
+      "short_name": "今日",
+      "url": "./index.html#today",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "忘记本",
+      "short_name": "忘记本",
+      "url": "./index.html#forgotten",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "screenshots/home.png",
+      "sizes": "390x844",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "今日十词"
+    },
+    {
+      "src": "screenshots/home-desktop.png",
+      "sizes": "1280x960",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "桌面布局"
+    }
+  ]
+}
