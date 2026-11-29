@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#1d2a33"/>
+  <g transform="rotate(-3 256 256)">
+    <rect x="86" y="60" width="340" height="392" rx="42" fill="#f7f1e6"/>
+    <path d="M350 60v38h38" fill="none" stroke="#d6c2a8" stroke-width="4"/>
+    <path d="M350 60h38v38h-38z" fill="#e8dac6"/>
+    <text x="122" y="128" fill="#95422d" font-family="Georgia,serif" font-size="32" letter-spacing="2">CET · 6</text>
+    <g fill="#b75437">
+      <rect x="122" y="146" width="5" height="21" rx="2"/><rect x="138" y="146" width="5" height="21" rx="2"/><rect x="154" y="146" width="5" height="21" rx="2"/><rect x="170" y="146" width="5" height="21" rx="2"/><rect x="186" y="146" width="5" height="21" rx="2"/><rect x="202" y="146" width="5" height="21" rx="2"/><rect x="218" y="146" width="5" height="21" rx="2"/><rect x="234" y="146" width="5" height="21" rx="2"/><rect x="250" y="146" width="5" height="21" rx="2"/><rect x="266" y="146" width="5" height="21" rx="2"/>
+    </g>
+    <text x="256" y="350" fill="#1d2a33" font-family="STSong,SimSun,serif" font-size="248" text-anchor="middle">拾</text>
+    <line x1="200" y1="397" x2="312" y2="397" stroke="#ddcfba" stroke-width="3"/>
+    <text x="256" y="430" fill="#877c6c" font-family="STSong,SimSun,serif" font-size="24" text-anchor="middle">每天十词</text>
+  </g>
+</svg>
